@@ -1,25 +1,80 @@
 # Overview
-The data storage and maintenance section deals with setting the stage for the simulation. From user input, it will read in the config.txt file and store that data in a Config class object. From that Config object, the region.csv file will be read into a Region class object.
 
-The initial city characteristics of population in each cell, pollution, amount of workers, and amount of goods are set to 0 upon reading the region.csv file. After doing this, the simulation phase is ready to begin.
+The **data storage and maintenance** phase prepares the simulation environment. Based on user input, it reads from a `config.txt` file and stores the values in a `Config` class object. From this, it locates and loads the `region.csv` file into a `Region` class object.
+
+When the region is initialized, the city characteristics—such as population per cell, pollution, available workers, and goods—are all set to 0. Once the region is set up, the simulation phase can begin.
+
+---
 
 ## Data Objects and Functions
+
 ### Config Class
-The Config class will hold string region, int time, and int refreshRate that will be used later on in the simulation phase. The class has a default constructor, getters and setters, and the data is set by the OpenConfig function. 
+
+Holds configuration values:
+- `string region`
+- `int time`
+- `int refreshRate`
+
+Includes a default constructor, getters and setters, and is initialized via the `OpenConfig()` function.
+
+---
 
 ### Region Class
-The region class contains 5 private variable members: a 2D Cell vector region, int rows, cols, availableWorkers, and availableGoods.  It has the GetRegion function that returns the 2D vector passed by reference, getters/setters for the private variable members, a default constructor and a parameterized constructor that takes a 2D input vector int rows/cols, and a PrintRegion function that outputs the reason to the terminal.
 
-### PrintRegion()
-Goes through each Cell and outputs its population to the screen.
-If the population is 0 it will just output the type of Cell it is.
+Stores simulation data and city layout. Contains:
+- A private 2D vector of `Cell` objects
+- `int rows`
+- `int cols`
+- `int availableWorkers`
+- `int availableGoods`
+
+Provides:
+- `GetRegion()` → returns the 2D vector by reference  
+- `PrintRegion()` → displays the region’s contents in the terminal  
+- Getters/setters, default constructor, and a parameterized constructor that accepts a 2D vector and dimensions.
+
+---
+
+### `void PrintRegion()`
+
+Iterates through each `Cell` and prints its population.  
+If a cell has a population of 0, it displays the cell’s type instead.
+
+---
 
 ### Cell Class
-The cell class contains 7 private variable members: char cellType, int population, int pollution, bool canGrow, int rowIndex, int colIndex, and int happinessLevel. They all have getters and setters as well as a default constructor and a parameterized constructor that takes in the celltType.
 
-### void OpenConfig()
-Responsible for setting up the Config class. Prompts user for a config.txt file name that is checked if valid, reads the data from the file, and stored in the Config class object. It then sparses the config.txt file, and attempts to open the region.csv file. If can’t open, the program will end, if the region.csv file is formatted incorrectly, the program will end. Checks all other data members of the simulation to see if formatted correctly then stores them all in a Region class object or a Simulation class object. 
+Each cell stores:
 
-### vector<Cell*> FormatCells(region& region)
-This function will group Residential, Commercial, and Industrial cells, in that order. This is done such that Commercial Cells take precedence over Industrial Cells when UpdateCity is running.
-This function will group Residential, Commercial, and Industrial cells, in that order. This is done such that Commercial Cells take precedence over Industrial Cells when UpdateCity is running.
+- `char cellType`
+- `int population`
+- `int pollution`
+- `bool canGrow`
+- `int rowIndex`
+- `int colIndex`
+- `int happinessLevel`
+
+Includes a default constructor, a parameterized constructor (accepting `cellType`), and standard getters/setters.
+
+---
+
+### `void OpenConfig()`
+
+Responsible for setting up the `Config` object.  
+- Prompts the user for a `config.txt` filename and checks if it is valid.
+- Parses the file, extracting settings and attempting to load the `region.csv` file.
+- Validates formatting of both files.
+- On success, initializes the simulation’s `Region` and `Config` objects.
+- On failure (invalid file or bad format), the program exits with an error.
+
+---
+
+### `vector<Cell*> FormatCells(Region& region)`
+
+Groups the cells in this specific order:
+1. Residential
+2. Commercial
+3. Industrial
+
+This ordering ensures that **Commercial cells take precedence over Industrial** during the update phase. It is used during city updates to prioritize resource allocation and growth logic.
+
