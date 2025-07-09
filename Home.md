@@ -12,3 +12,9 @@ Interactive timestep simulation
 Tools to analyze pollution and happiness in the region
 
 Use the pages in this wiki to explore how the system works, how to run it, and how each component is structured.
+
+[Data Storage and Maintenance](Data-Storage-and-Maintenance)
+
+[Simulation](Simulation)
+
+[Analyze](Analyze)
