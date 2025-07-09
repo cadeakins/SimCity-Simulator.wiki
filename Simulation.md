@@ -10,6 +10,11 @@ The `Simulate()` function iterates through each Industrial, Commercial, and Resi
 
 ---
 
+## High Level Visual Overview
+![image](https://github.com/user-attachments/assets/11a907e2-c519-4d38-b9a2-858e39915076)
+---
+
+
 ## Data Objects and Functions
 
 ### Simulation Class
@@ -65,3 +70,7 @@ Used for both pollution updates and growth condition checks.
 
 Iterates over each cell in the region:
 - If a cell’s pollution is ≥ 2, it increases the pollution of the neighboring cell in the **user-specified wind direction** by 1.
+
+## Lower Level Overview
+![low](https://github.com/user-attachments/assets/82247f37-d38e-4760-aafa-488784a5df82)
+
