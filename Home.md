@@ -25,6 +25,11 @@ This project is separated into 3 phases:
 
 [Analyze](Analyze)
 
+Diagram: 
+--
+![image](https://github.com/user-attachments/assets/64357061-ff14-4cbc-8f0c-f68b9c44866a)
+
+
 ---
 **Created by** Cade Medearis 
 **Contact:** cademedearis@gmail.com
