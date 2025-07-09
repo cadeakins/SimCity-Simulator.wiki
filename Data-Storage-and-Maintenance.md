@@ -5,7 +5,10 @@ The **data storage and maintenance** phase prepares the simulation environment. 
 When the region is initialized, the city characteristics—such as population per cell, pollution, available workers, and goods—are all set to 0. Once the region is set up, the simulation phase can begin.
 
 ---
+## High Level Visual Overview
 
+![image](https://github.com/user-attachments/assets/a0f6ceff-0f4b-4627-9d3b-6479fa9c4745)
+---
 ## Data Objects and Functions
 
 ### Config Class
