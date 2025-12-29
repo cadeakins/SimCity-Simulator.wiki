@@ -11,7 +11,9 @@ The `Simulate()` function iterates through each Industrial, Commercial, and Resi
 ---
 
 ## High Level Visual Overview
-![image](https://github.com/user-attachments/assets/11a907e2-c519-4d38-b9a2-858e39915076)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/11a907e2-c519-4d38-b9a2-858e39915076" />
+</p>
 ---
 
 
@@ -72,5 +74,6 @@ Iterates over each cell in the region:
 - If a cell’s pollution is ≥ 2, it increases the pollution of the neighboring cell in the **user-specified wind direction** by 1.
 
 ## Lower Level Overview
-![low](https://github.com/user-attachments/assets/82247f37-d38e-4760-aafa-488784a5df82)
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/82247f37-d38e-4760-aafa-488784a5df82" \>
+</p>
