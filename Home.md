@@ -27,10 +27,19 @@ This project is separated into 3 phases:
 
 Diagram: 
 --
-![image](https://github.com/user-attachments/assets/64357061-ff14-4cbc-8f0c-f68b9c44866a)
-
+<p align="center">
+<img src=https://github.com/user-attachments/assets/64357061-ff14-4cbc-8f0c-f68b9c44866a />
+</p>
 
 ---
-**Created by** Cade Medearis 
-**Contact:** cademedearis@gmail.com
-##Linkedin:** https://www.linkedin.com/in/cademedearis/
+**Created by**
+
+Cade Medearis 
+
+**Contact:** 
+
+cademedearis@gmail.com
+
+**Linkedin:** 
+
+https://www.linkedin.com/in/cademedearis/
