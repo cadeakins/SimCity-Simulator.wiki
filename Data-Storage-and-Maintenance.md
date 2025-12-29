@@ -6,8 +6,9 @@ When the region is initialized, the city characteristics—such as population pe
 
 ---
 ## High Level Visual Overview
-
-![image](https://github.com/user-attachments/assets/a0f6ceff-0f4b-4627-9d3b-6479fa9c4745)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/a0f6ceff-0f4b-4627-9d3b-6479fa9c4745" />
+</p>
 ---
 ## Data Objects and Functions
 
