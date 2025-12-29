@@ -13,7 +13,10 @@ All functionality is defined in `Analyze.cpp`.
 
 ---
 ## High Level Visual Overview
-![image](https://github.com/user-attachments/assets/db287b82-e796-469e-9426-fae22938b413)
+<p align="center">
+
+<img src="https://github.com/user-attachments/assets/db287b82-e796-469e-9426-fae22938b413" />
+</p>
 ---
 ## Data Objects and Functions
 
